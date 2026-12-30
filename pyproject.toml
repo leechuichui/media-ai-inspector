@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-ai-inspector"
+version = "0.1.0"
+description = "Inspect local image and video headers, EXIF dates, PNG generator tags and C2PA markers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+media-ai-inspector = "media_inspector:main"
+
+[project.urls]
+Repository = "https://github.com/leechuichui/media-ai-inspector"
+
+[tool.setuptools]
+py-modules = ["media_inspector"]
